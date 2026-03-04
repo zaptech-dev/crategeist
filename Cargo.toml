@@ -1,0 +1,32 @@
+[package]
+name = "cargo-crategeist"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Expose the hidden cost of your Rust dependencies"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/arferreira/crategeist"
+homepage = "https://github.com/arferreira/crategeist"
+keywords = ["cargo", "dependencies", "security", "compile-time", "analysis"]
+categories = ["development-tools::cargo-plugins", "command-line-utilities"]
+
+[[bin]]
+name = "cargo-crategeist"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+clap-cargo = "0.15"
+cargo_metadata = "0.19"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rustsec = { version = "0.32", features = ["git"] }
+regex = "1"
+ignore = "0.4"
+rayon = "1"
+petgraph = "0.7"
+maud = "0.27"
+comfy-table = "7"
+colored = "3"
+anyhow = "1"
