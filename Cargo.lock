@@ -209,26 +209,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "cargo-crategeist"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "cargo_metadata",
- "clap",
- "clap-cargo",
- "colored",
- "comfy-table",
- "ignore",
- "maud",
- "petgraph",
- "rayon",
- "regex",
- "rustsec",
- "serde",
- "serde_json",
-]
-
-[[package]]
 name = "cargo-lock"
 version = "11.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -437,6 +417,26 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280"
 dependencies = [
  "libc",
+]
+
+[[package]]
+name = "crategeist"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "cargo_metadata",
+ "clap",
+ "clap-cargo",
+ "colored",
+ "comfy-table",
+ "ignore",
+ "maud",
+ "petgraph",
+ "rayon",
+ "regex",
+ "rustsec",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
