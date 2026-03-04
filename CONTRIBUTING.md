@@ -5,7 +5,7 @@ Thanks for wanting to contribute. Here's how to get started.
 ## Development setup
 
 ```sh
-git clone https://github.com/arferreira/crategeist.git
+git clone https://github.com/zaptech-dev/crategeist.git
 cd crategeist
 cargo build
 ```
@@ -32,7 +32,7 @@ Make sure there are no warnings.
 
 ## What to work on
 
-Check the [issues](https://github.com/arferreira/crategeist/issues) for open tasks. If you want to work on something not listed, open an issue first to discuss the approach.
+Check the [issues](https://github.com/zaptech-dev/crategeist/issues) for open tasks. If you want to work on something not listed, open an issue first to discuss the approach.
 
 Good first contributions:
 - Improving unused dependency detection accuracy

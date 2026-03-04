@@ -6,8 +6,8 @@ rust-version = "1.85"
 description = "Expose the hidden cost of your Rust dependencies"
 license = "MIT"
 readme = "README.md"
-repository = "https://github.com/arferreira/crategeist"
-homepage = "https://github.com/arferreira/crategeist"
+repository = "https://github.com/zaptech-dev/crategeist"
+homepage = "https://github.com/zaptech-dev/crategeist"
 keywords = ["cargo", "dependencies", "security", "compile-time", "analysis"]
 categories = ["development-tools::cargo-plugins", "command-line-utilities"]
 
